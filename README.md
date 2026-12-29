@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Movis%20Thakur&fontSize=46&fontColor=ffffff&desc=Data%20Engineering%20Student%20%C2%B7%20Sheridan%20College&descAlignY=66&descSize=17" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Movis%20Thakur&fontSize=46&fontColor=ffffff&desc=Data%20Engineering%20%C2%B7%20Python%20%C2%B7%20SQL%20%C2%B7%20Cloud&descAlignY=66&descSize=17" width="100%" alt="header"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=29B5E8&center=true&vCenter=true&width=640&lines=Building+data+pipelines+on+Azure+and+AWS;Snowflake+%C2%B7+dbt+%C2%B7+Airflow+%C2%B7+Databricks+%C2%B7+PySpark;Seeking+a+Summer+2027+data+engineering+co-op" alt="typing"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=29B5E8&center=true&vCenter=true&width=640&lines=Building+reliable+data+pipelines+on+Azure+and+AWS;Snowflake+%C2%B7+dbt+%C2%B7+Airflow+%C2%B7+Databricks+%C2%B7+PySpark;Turning+raw+data+into+analysis-ready+models" alt="typing"/>
 
 <a href="https://linkedin.com/in/movis-thakur"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:thakurmovis@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
@@ -14,16 +14,17 @@
 
 ### 👋 About me
 
-- 🎓 **Software Development & Network Engineering** at Sheridan College (graduating Dec 2027)
-- 👨‍🏫 **Applied Computing Learning Assistant** at Sheridan, tutoring Python and SQL
-- 🏢 Previously **IT Asset Assistant (Co-op)** at the Ontario Public Service, where I automated asset data cleanup with VBA + Python and built Power BI dashboards
+- 🎓 **Software Development & Network Engineering** at Sheridan College
+- 👨‍🏫 **Applied Computing Learning Assistant (Co-op)** at Sheridan, where I tutored Python and SQL
+- 🏢 **IT Asset Assistant (Co-op)** at the Ontario Public Service, where I automated asset data cleanup with VBA + Python and built Power BI dashboards
 - 🏆 Competed in **2 data hackathons** (CDC, Kafka, Airflow)
 
-### 🔨 What I'm working on
+### 🎯 What I focus on
 
-- Sharpening **SQL** and **PySpark** for data engineering interviews
-- Next project: a **real-time streaming pipeline** with Kafka + Airflow
-- Adding a **Tableau dashboard** to my Uber Eats pipeline
+- **Incremental, metadata-driven ingestion:** loading only new data, with one pipeline serving many tables
+- **Data modeling:** medallion architecture, star schemas, SCD Type 2 history
+- **Orchestration and testing:** Airflow scheduling and dbt tests that catch bad data before it reaches reports
+- **Cloud data platforms:** Azure, AWS, Snowflake and Databricks
 
 ---
 
